@@ -36,6 +36,14 @@
         <button>enviar</button>
     </form>
 
-
+    <h2>trabalhando com o swap</h2>
+    <h3>hx-swap - ele substitui a div #conteudo-swap para o retorno</h3>
+    <h3>dessa forma podemos incluir o html sem ficarmos refem do html que ja esta na pagina </h3>
+     <button
+      hx-get="/trocar-conteudo"
+      hx-target="#conteudo-swap"
+      hx-swap="outerHTML"
+     >carregar conteúdo</button>
+     <div id="conteudo-swap"></div>
 </body>
 </html>
