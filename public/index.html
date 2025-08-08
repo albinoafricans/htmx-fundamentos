@@ -13,12 +13,29 @@
 <body>
     <h1>HTMX Fundamentos </h1>
 
-        <!--hx-get - trabalhando com o GET -->
-        <!--hx-trigger -->
-        <!--hx-target -->
+        <h2>trabalhando com o GET</h2>
+
+        <h3>utilizando hx-get</h3>
         <button hx-get="/carregar-conteudo">carregar conteúdo via botão</button>
+        
+        <h3>utilizando hx-get + hx-trigger</h3>
         <p hx-get="/carregar-conteudo" hx-trigger="click[ctrlKey]">carregar conteúdo via trigger</p>
+        
+        <h3>utilizando hx-get + hx-target</h3>
         <button hx-get="/carregar-conteudo" hx-target="#conteudo-get">carregar conteúdo via botão</button>
         <div id="conteudo-get"></div>
+
+
+    <h2>trabalhando com o POST</h2>
+    <h3>utilizando hx-post + hx-trigger</h3>
+    <form hx-post="/enviar-formulario" hx-trigger="submit">
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" > 
+
+        <!-- o conteúdo do atributo NAME do input que sera enviado ao backend, devidamente configurado, como exemplificado abaixo -->
+        <button>enviar</button>
+    </form>
+
+
 </body>
 </html>
