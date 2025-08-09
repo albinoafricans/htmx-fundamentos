@@ -45,5 +45,17 @@
       hx-swap="outerHTML"
      >carregar conteúdo</button>
      <div id="conteudo-swap"></div>
+
+    <h2>trabalhando com o polling</h2>
+    <h3>hx-trigger="every x tempo" </h3>
+    <h3>Polling - programar requests a cada x tempo no  backend</h3>
+    <div 
+        hx-get="/tempo-servidor" 
+        hx-trigger="every 5s" 
+        hx-target="#tempo-servidor"
+    >
+    <p>carregando hora do servidor ...</p>
+    </div>
+    <div id="tempo-servidor"></div>
 </body>
 </html>
